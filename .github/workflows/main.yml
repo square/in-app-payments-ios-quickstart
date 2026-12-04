@@ -13,10 +13,10 @@ jobs:
     runs-on: macos-latest
     steps:
     - name: Checkout Code
-      uses: actions/checkout@v5
+      uses: actions/checkout@v5.1.0
 
     - name: Setup Xcode
-      uses: ./.github/actions/setup-xcode
+      uses: $/.github/actions/setup-xcode
 
     - name: Build App
       run: |
