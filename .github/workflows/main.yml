@@ -10,13 +10,14 @@ on:
 
 jobs:
   build:
-    runs-on: macos-latest
+    # setup-xcode selects Xcode 16.4, which macos-latest (macOS 26) no longer has.
+    runs-on: macos-15
     steps:
     - name: Checkout Code
-      uses: actions/checkout@v5
+      uses: actions/checkout@v5.1.0
 
     - name: Setup Xcode
-      uses: ./.github/actions/setup-xcode
+      uses: $/.github/actions/setup-xcode
 
     - name: Build App
       run: |
